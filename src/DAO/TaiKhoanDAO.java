@@ -6,7 +6,6 @@ package DAO;
 
 import DTO.TaiKhoanDTO;
 import java.util.ArrayList;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -243,6 +242,7 @@ public class TaiKhoanDAO {
         return ketQua;
     }
 
+    
     public int Xoa(int maTK) {
         int ketQua = 0;
         try {

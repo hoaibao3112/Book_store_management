@@ -19,7 +19,7 @@ public class ConnectDB {
         Connection connection = null;
         try {
             Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
-            connection = DriverManager.getConnection("jdbc:sqlserver://localhost:1433;databaseName=QLBS;user=sa;password=13376655;encrypt=false");
+            connection = DriverManager.getConnection("jdbc:sqlserver://localhost:1433;databaseName=QLBSCu;user=sa;password=123456;encrypt=false");
         } catch (ClassNotFoundException | SQLException e) {
             // TODO Auto-generated catch block
             e.printStackTrace();
@@ -40,5 +40,9 @@ public class ConnectDB {
     public static void main(String[] args) {
         Connection c = getConnection();
         closeConnection(c);
+    }
+
+    public static Object getInstance() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 }

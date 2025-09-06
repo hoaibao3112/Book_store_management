@@ -34,6 +34,7 @@ import javax.swing.event.ListSelectionEvent;
 import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 import javax.swing.table.TableColumnModel;
+import GUI.CTKhachHangGUI;
 
 /**
  *
@@ -53,6 +54,8 @@ public final class BanHangGUI extends javax.swing.JPanel {
     SanPhamGUI sanPhamGUI = new SanPhamGUI();
     HoaDonBUS hoaDonBUS = new HoaDonBUS();
     CTHoaDonBUS ctBUS = new CTHoaDonBUS();
+    CTKhachHangGUI ctkhachhangGUI=new CTKhachHangGUI();
+    
 
     public BanHangGUI() {
         initComponents();
@@ -966,6 +969,8 @@ public final class BanHangGUI extends javax.swing.JPanel {
         if (isAvailableQuantity(idSP, desiredQuantity)) {
             updateOrAddProductToCart(idSP, desiredQuantity);
             TongTien();
+            //CẦN THÊM VÀO 1 HÀM ĐỂ GỌI ĐẾN GIAO DIỆN CTKHACHHANG
+            
         }
     }//GEN-LAST:event_btnChonActionPerformed
     // Kiểm tra tính hợp lệ của số lượng và hiển thị thông báo lỗi nếu không hợp lệ
